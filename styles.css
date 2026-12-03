@@ -19,10 +19,17 @@ body{margin:0;background:#fff;font-family:Georgia,"Times New Roman",serif;-webki
 
 /* Hero */
 #spark-clean .sc-hero{text-align:center;padding:64px 0 42px}
-#spark-clean h1{max-width:920px;margin:0 auto;font-size:52px;line-height:1.16;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
+#spark-clean h1{max-width:1080px;margin:0 auto;font-size:clamp(26px,3.7vw,46px);line-height:1.16;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
+#spark-clean .sc-title-line{display:block}
 #spark-clean .sc-project-name{font:inherit;letter-spacing:inherit;white-space:nowrap;background:var(--sc-grad);background-clip:text;-webkit-background-clip:text;color:transparent}
-#spark-clean .sc-authors{margin-top:34px;font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--sc-muted)}
-#spark-clean .sc-authors::before{content:"";display:block;width:56px;height:2px;margin:0 auto 30px;border-radius:2px;background:var(--sc-grad)}
+#spark-clean .sc-authors{margin-top:26px;font-size:20px;line-height:1.55;color:var(--sc-ink)}
+#spark-clean .sc-authors::before{content:"";display:block;width:56px;height:2px;margin:0 auto 22px;border-radius:2px;background:var(--sc-grad)}
+
+#spark-clean .sc-affiliations{margin-top:6px;font-size:16px;line-height:1.55;color:var(--sc-muted)}
+#spark-clean .sc-authors span,#spark-clean .sc-affiliations span{display:inline-block}
+#spark-clean .sc-affiliations span{margin-inline:6px}
+#spark-clean .sc-hero sup{font-size:.65em;line-height:0}
+#spark-clean .sc-affiliations sup{margin-right:.18em}
 
 /* Gallery: one horizontally scrolling row of large cards; the row runs to the window edges and its ends line up with the content column */
 #spark-clean .sc-showcase-section{--gut:28px;--card:min(440px,40vw);--clip:clamp(360px,34vw,440px);--gap:32px;padding:0 0 calc(var(--sc-space) - 24px)}
@@ -165,8 +172,10 @@ body{margin:0;background:#fff;font-family:Georgia,"Times New Roman",serif;-webki
  #spark-clean .sc-showcase video{padding:14px}
  #spark-clean .sc-showcase figcaption{font-size:16px;margin-top:12px}
  #spark-clean .sc-gal-btn{display:none}
- #spark-clean h1{font-size:31px;line-height:1.22;letter-spacing:-.02em}
- #spark-clean .sc-authors{margin-top:26px;font-size:13px}
+ #spark-clean h1{font-size:clamp(26px,4.4vw,30px);line-height:1.22;letter-spacing:-.02em}
+ #spark-clean .sc-title-line{display:inline}
+ #spark-clean .sc-authors{font-size:17px}
+ #spark-clean .sc-affiliations{font-size:15px}
  #spark-clean .sc-authors::before{margin-bottom:24px}
  #spark-clean h2{font-size:29px}
  #spark-clean .sc-heading{margin-bottom:32px}

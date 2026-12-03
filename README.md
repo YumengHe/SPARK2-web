@@ -16,7 +16,7 @@ Open `http://127.0.0.1:8767/`.
 
 ## Page structure
 
-1. Bold title beginning with SPARK+, followed by an anonymous author line.
+1. Bold title beginning with SPARK+, followed by the author byline and numbered affiliations.
 2. Gallery: SPARK+ motion clips, each with its task sentence.
 3. Overview: the paper's teaser figure, a shortened abstract and the three-minute video (with sound, played on request).
 4. Method: the overview figure and four stages.
